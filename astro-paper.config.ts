@@ -2,10 +2,10 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://astro-paper.pages.dev/",
-    title: "AstroPaper",
+    url: "[https://beckluo.com/](https://beckluo.com/)",
+    title: "龙门阵",
     description: "A minimal, responsive and SEO-friendly Astro blog theme.",
-    author: "Sat Naing",
+    author: "Beck Luo",
     profile: "https://satna.ing",
     ogImage: "default-og.jpg",
     lang: "en",
