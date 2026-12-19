@@ -2,14 +2,14 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "[https://beckluo.com/](https://beckluo.com/)",
+    url: "https://beckluo.com/",
     title: "龙门阵",
-    description: "A minimal, responsive and SEO-friendly Astro blog theme.",
+    description: "一位40+的中年人，尝试学习知识、分享生活、工作中的点点滴滴",
     author: "Beck Luo",
-    profile: "https://satna.ing",
+    profile: "[https://beckluo.com/](https://beckluo.com/)",
     ogImage: "default-og.jpg",
-    lang: "en",
-    timezone: "Asia/Bangkok",
+    lang: "zh-CN",
+    timezone: "Asia/Shanghai",
     dir: "ltr",
   },
   posts: {
@@ -22,17 +22,16 @@ export default defineAstroPaperConfig({
     showArchives: true,
     showBackButton: true,
     editPost: {
-      enabled: true,
-      url: "https://github.com/satnaing/astro-paper/edit/main/",
+      enabled: false,
+      url: "https://github.com/CBeckLuo/blog/edit/main/",
     },
     search: "pagefind",
     toc: true,
   },
   socials: [
-    { name: "github",   url: "https://github.com/satnaing/astro-paper" },
-    { name: "x",        url: "https://x.com/username" },
-    { name: "linkedin", url: "https://www.linkedin.com/in/username/" },
-    { name: "mail",     url: "mailto:yourmail@gmail.com" },
+    { name: "github",   url: "https://github.com/CBeckLuo" },
+    { name: "x",        url: "https://x.com/Beck28260282" },
+    { name: "mail",     url: "mailto:coolluoyu@gmail.com" },
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },
