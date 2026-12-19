@@ -7,7 +7,7 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --font-app: var(--font-google-sans-code);
+  --font-app: "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 /* Light theme values */
@@ -17,9 +17,9 @@
   --foreground: #282728;
   --accent: #006cac;
   --accent-foreground: #ffffff;
-  --muted: #e6e6e6;
+  --muted: #ebe6dc;
   --muted-foreground: #6b7280;
-  --border: #ece9e9;
+  --border: #e5dfd5;
 }
 
 /* Dark theme values */
@@ -28,7 +28,7 @@
   --foreground: #eaedf3;
   --accent: #ff6b01;
   --accent-foreground: #ffffff;
-  --muted: #343f60;
+  --muted: #1f1f1f;
   --muted-foreground: #afb9ca;
   --border: #ab4b08;
 }
