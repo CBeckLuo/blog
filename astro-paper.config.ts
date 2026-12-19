@@ -6,7 +6,7 @@ export default defineAstroPaperConfig({
     title: "龙门阵",
     description: "一位40+的中年人，尝试学习知识、分享生活、工作中的点点滴滴",
     author: "Beck Luo",
-    profile: "[https://beckluo.com/](https://beckluo.com/)",
+    profile: "https://beckluo.com/",
     ogImage: "default-og.jpg",
     lang: "zh-CN",
     timezone: "Asia/Shanghai",
