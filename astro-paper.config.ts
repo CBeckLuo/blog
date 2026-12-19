@@ -8,7 +8,7 @@ export default defineAstroPaperConfig({
     author: "Beck Luo",
     profile: "https://beckluo.com/",
     ogImage: "default-og.jpg",
-    lang: "zh-CN",
+    lang: "en",
     timezone: "Asia/Shanghai",
     dir: "ltr",
   },
