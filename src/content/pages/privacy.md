@@ -3,10 +3,6 @@ title: "隐私政策"
 description: "「龙门阵」博客的隐私政策与数据说明。"
 ---
 
----
-layout: ../layouts/AboutLayout.astro
-title: "隐私政策"
----
 
 最后更新日期：2026年12月24日
 
