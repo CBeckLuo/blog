@@ -22,3 +22,5 @@ description: 关于 Beck Luo 和「龙门阵」这个博客。
 - **X (Twitter)**：[Beck28260282](https://x.com/Beck28260282)
 
 感谢你的到访与阅读！
+
+阅读本网站的 [隐私政策](/privacy)
